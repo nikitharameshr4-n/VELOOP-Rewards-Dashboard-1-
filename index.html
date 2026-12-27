@@ -1,0 +1,88 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rewards Demo</title>
+
+    <!-- Connect CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="logo">◎ Rewards Demo</div>
+
+        <div class="nav-links">
+            <a href="#summary">Summary</a>
+            <a href="#progress">Progress</a>
+        </div>
+    </nav>
+
+    <main class="container" id="summary">
+
+        <!-- Welcome Section -->
+        <section class="welcome">
+            <h1>Welcome back, Demo User 👋</h1>
+            <p>Your rewards summary. All values are sample data.</p>
+        </section>
+
+        <!-- Reward Cards -->
+        <section class="cards">
+
+            <div class="card">
+                <p>💰 Sample VEs</p>
+                <h2>1,250</h2>
+                <small>Sample value</small>
+            </div>
+
+            <div class="card">
+                <p>⭐ Sample XP</p>
+                <h2>640</h2>
+                <small>Sample value</small>
+            </div>
+
+            <div class="card">
+                <p>💎 Sample Gems</p>
+                <h2>18</h2>
+                <small>Sample value</small>
+            </div>
+
+        </section>
+
+        <!-- Progress Section -->
+        <section class="progress-card" id="progress">
+
+            <h3>
+                Level progress
+                <span class="badge">Sample</span>
+            </h3>
+
+            <p>640 of 1,000 XP to the next level</p>
+
+            <div class="progress-bar">
+                <div class="progress-fill"></div>
+            </div>
+
+            <button id="activityBtn">View Activity</button>
+
+            <div id="activity" class="activity">
+                <p>No recent activity to show. This is sample demo data.</p>
+            </div>
+
+        </section>
+
+        <footer>
+            Frontend demo for an internship task.
+            Not the official VELOOP Rewards site. No backend.
+        </footer>
+
+    </main>
+
+    <!-- Connect JavaScript -->
+    <script src="script.js"></script>
+
+</body>
+</html>
