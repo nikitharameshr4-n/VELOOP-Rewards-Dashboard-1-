@@ -1,0 +1,118 @@
+# VELOOP Rewards -- Frontend Development Project
+
+A responsive frontend dashboard project prepared as part of the VELOOP
+Rewards Frontend Development internship assignment.
+
+## Intern Details
+
+-   **Intern:** Nikitha R
+-   **Intern ID:** VLRINT202604598
+-   **Domain:** Frontend Development
+-   **Project:** VELOOP Rewards Dashboard
+
+## Project Overview
+
+The goal of this project is to create a clear, user-friendly dashboard
+concept for viewing reward information, earning progress, earning
+categories, and recent activity.
+
+The VELOOP Rewards website home page displays earning categories such as
+Bonus Income, Play & Earn, App Task, Captcha & Earn, Watch Ad & Earn,
+Take Survey, Social Rewards, and Promo Code.
+
+This dashboard is an independent frontend demonstration. It does not
+connect to VELOOP's production systems, process real rewards, or display
+real user account information.
+
+## Planned Features
+
+-   Dashboard welcome section
+-   Summary cards with clearly labelled fictional demo values
+-   Weekly progress indicator using demo data
+-   Earning category cards
+-   Recent activity section using sample entries
+-   View Activity interaction
+-   Responsive layout for desktop and mobile screens
+
+## Technology Stack
+
+The intended implementation uses:
+
+-   HTML -- page structure
+-   CSS -- styling and responsive layout
+-   JavaScript -- client-side interactions
+
+**Framework confirmation:** The final technology stack is subject to
+confirmation from the internship mentor. Do not add React or another
+framework unless it is required or approved.
+
+## Project Structure
+
+``` text
+VELOOP-Rewards/
+├── index.html
+├── style.css
+├── script.js
+├── README.md
+└── screenshots/
+```
+
+Add the `screenshots/` folder when project screenshots are available.
+
+## Getting Started
+
+1.  Download or clone this repository.
+2.  Open the `VELOOP-Rewards` folder in Visual Studio Code.
+3.  Confirm that `index.html`, `style.css`, and `script.js` are in the
+    same project folder.
+4.  Open `index.html` in a browser, or use the Live Server extension if
+    available.
+5.  Test the page at desktop and mobile screen widths.
+
+## Testing Checklist
+
+-   [ ] Page loads without errors.
+-   [ ] CSS file is connected and styles are displayed.
+-   [ ] JavaScript file is connected.
+-   [ ] All visible buttons and interactions work as intended.
+-   [ ] View Activity displays the expected activity information.
+-   [ ] Layout fits mobile screens without horizontal scrolling.
+-   [ ] Text and controls remain readable.
+-   [ ] No content overlaps at common screen sizes.
+-   [ ] Screenshots are captured after testing.
+
+Only mark a checklist item complete after testing it.
+
+## Demo Data and Limitations
+
+Any points, earnings, task counts, progress percentages, or activity
+records shown in the dashboard are fictional sample data for
+demonstration. They are not actual VELOOP balances, payments, or reward
+records.
+
+This is a frontend-only project unless the official assignment or mentor
+specifies otherwise. No real login, payment, reward redemption, or
+backend integration is claimed.
+
+## Screenshots
+
+Add screenshots of the completed and tested project to the
+`screenshots/` folder, then link them here. For example:
+
+``` markdown
+![Desktop dashboard](screenshots/desktop-dashboard.png)
+![Mobile dashboard](screenshots/mobile-dashboard.png)
+```
+
+## Author
+
+**Nikitha R**\
+VELOOP Intern ID: `VLRINT202604598`\
+Frontend Development
+
+## Acknowledgement
+
+Prepared for the VELOOP Rewards Frontend Development internship
+assessment. The implementation and final documentation should be updated
+to reflect the actual completed work and the mentor's confirmed
+requirements.
